@@ -5,64 +5,22 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="498eea32-823b-4fcd-a2ce-b20d6bdf2399" name="Changes" comment="basic functionality for leds.">
-      <change afterPath="$PROJECT_DIR$/Server/core.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_24_01_2025_12_27__Changes_.xml" beforeDir="false" />
+      <change afterPath="$PROJECT_DIR$/Device/Communicator/LICENSE/LICENSE.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Device/Communicator/LICENSE/licenses/Apache2.0" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Device/Communicator/LICENSE/licenses/Eclipse Public License -v 2.0" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Device/Communicator/LICENSE/licenses/GNU Free Documentation License" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Device/Communicator/LICENSE/licenses/MIT" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Device/Updater/LICENSE.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Server/LICENSE/LICENSE.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Server/LICENSE/licenses/Apache2.0" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Server/LICENSE/licenses/Eclipse Public License -v 2.0" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Device/Communicator/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Device/Communicator/pom.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Device/Communicator/src/main/java/service/CommunicatorService.java" beforeDir="false" afterPath="$PROJECT_DIR$/Device/Communicator/src/main/java/service/CommunicatorService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Device/Communicator/src/test/java/service/CommunicatorServiceTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/Device/Communicator/src/test/java/service/CommunicatorServiceTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Device/Communicator/target/classes/app/security/RestTemplateConfig.class" beforeDir="false" afterPath="$PROJECT_DIR$/Device/Communicator/target/classes/app/security/RestTemplateConfig.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Device/Communicator/target/classes/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/Device/Communicator/target/classes/application.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Device/Communicator/target/classes/service/CommunicatorService.class" beforeDir="false" afterPath="$PROJECT_DIR$/Device/Communicator/target/classes/service/CommunicatorService.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Device/Communicator/target/test-classes/service/CommunicatorServiceTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/Device/Communicator/target/test-classes/service/CommunicatorServiceTest.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Device/leds/leds.py" beforeDir="false" afterPath="$PROJECT_DIR$/Device/leds/leds.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/agent/controller/AgentController.java" beforeDir="false" afterPath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/agent/controller/AgentController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/agent/dto/AgentRegistrationRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/agent/dto/AgentRegistrationRequest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/agent/model/Agent.java" beforeDir="false" afterPath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/agent/model/Agent.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/agent/model/AgentCategory.java" beforeDir="false" afterPath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/agent/model/AgentCategory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/agent/repository/AgentRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/agent/repository/AgentRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/agent/service/AgentService.java" beforeDir="false" afterPath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/agent/service/AgentService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/common/exceptions/AlreadyExistsException.java" beforeDir="false" afterPath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/common/exceptions/AlreadyExistsException.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/common/util/TokenGenerator.java" beforeDir="false" afterPath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/common/util/TokenGenerator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/firmware/model/FirmwareVersion.java" beforeDir="false" afterPath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/firmware/model/FirmwareVersion.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/firmware/repository/FirmwareVersionRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/firmware/repository/FirmwareVersionRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/firmware/service/FirmwareVersionService.java" beforeDir="false" afterPath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/firmware/service/FirmwareVersionService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/user/controller/AuthController.java" beforeDir="false" afterPath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/user/controller/AuthController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/user/model/CustomUserDetails.java" beforeDir="false" afterPath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/user/model/CustomUserDetails.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/user/model/User.java" beforeDir="false" afterPath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/user/model/User.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/user/repository/AdminInvitationRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/user/repository/AdminInvitationRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/user/repository/RoleRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/user/repository/RoleRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/user/repository/UserRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/Server/src/main/java/IoTFleetManagement/user/repository/UserRepository.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Server/src/test/java/IoTFleetManagment/test/agent/controller/AgentControllerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/Server/src/test/java/IoTFleetManagment/test/agent/controller/AgentControllerTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/agent/controller/AgentController.class" beforeDir="false" afterPath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/agent/controller/AgentController.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/agent/dto/AgentRegistrationRequest.class" beforeDir="false" afterPath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/agent/dto/AgentRegistrationRequest.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/agent/model/Agent.class" beforeDir="false" afterPath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/agent/model/Agent.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/agent/model/AgentCategory.class" beforeDir="false" afterPath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/agent/model/AgentCategory.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/agent/service/AgentService.class" beforeDir="false" afterPath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/agent/service/AgentService.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/common/exceptions/AlreadyExistsException.class" beforeDir="false" afterPath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/common/exceptions/AlreadyExistsException.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/common/util/TokenGenerator.class" beforeDir="false" afterPath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/common/util/TokenGenerator.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/firmware/model/FirmwareVersion.class" beforeDir="false" afterPath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/firmware/model/FirmwareVersion.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/firmware/service/FirmwareVersionService.class" beforeDir="false" afterPath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/firmware/service/FirmwareVersionService.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/security/config/SecurityConfig.class" beforeDir="false" afterPath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/security/config/SecurityConfig.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/user/controller/AdminInvitationController.class" beforeDir="false" afterPath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/user/controller/AdminInvitationController.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/user/controller/AuthController.class" beforeDir="false" afterPath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/user/controller/AuthController.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/user/model/CustomUserDetails.class" beforeDir="false" afterPath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/user/model/CustomUserDetails.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/user/model/Role.class" beforeDir="false" afterPath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/user/model/Role.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/user/model/User.class" beforeDir="false" afterPath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/user/model/User.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/user/repository/UserRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/user/repository/UserRepository.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/user/service/AdminInvitationService.class" beforeDir="false" afterPath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/user/service/AdminInvitationService.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/user/service/CustomUserDetailsService.class" beforeDir="false" afterPath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/user/service/CustomUserDetailsService.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/user/service/UserService.class" beforeDir="false" afterPath="$PROJECT_DIR$/Server/target/classes/IoTFleetManagement/user/service/UserService.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Server/target/test-classes/IoTFleetManagment/test/agent/controller/AgentControllerTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/Server/target/test-classes/IoTFleetManagment/test/agent/controller/AgentControllerTest.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/target/test-classes/IoTFleetManagment/test/agent/service/AgentServiceTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/Server/target/test-classes/IoTFleetManagment/test/agent/service/AgentServiceTest.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/target/test-classes/IoTFleetManagment/test/firmware/service/FirmwareVersionServiceTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/Server/target/test-classes/IoTFleetManagment/test/firmware/service/FirmwareVersionServiceTest.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/target/test-classes/IoTFleetManagment/test/security/config/TestSecurityConfig.class" beforeDir="false" afterPath="$PROJECT_DIR$/Server/target/test-classes/IoTFleetManagment/test/security/config/TestSecurityConfig.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/target/test-classes/IoTFleetManagment/test/user/controller/AuthControllerTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/Server/target/test-classes/IoTFleetManagment/test/user/controller/AuthControllerTest.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/target/test-classes/IoTFleetManagment/test/user/service/AdminInvitationServiceTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/Server/target/test-classes/IoTFleetManagment/test/user/service/AdminInvitationServiceTest.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/target/test-classes/IoTFleetManagment/test/user/service/CustomUserDetailsServiceTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/Server/target/test-classes/IoTFleetManagment/test/user/service/CustomUserDetailsServiceTest.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Server/target/test-classes/IoTFleetManagment/test/user/service/UserServiceTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/Server/target/test-classes/IoTFleetManagment/test/user/service/UserServiceTest.class" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -324,10 +282,10 @@
     "Spring Boot.LoginApp.executor": "Run",
     "Spring Boot.LoginAppWithDocker.executor": "Run",
     "com.codeium.enabled": "true",
-    "git-widget-placeholder": "107-code-review-server-sided",
+    "git-widget-placeholder": "develop",
     "ignore.virus.scanning.warn.message": "true",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/thatg/IdeaProjects/core/Device/Updater",
+    "last_opened_file_path": "/Users/lala/IdeaProjects/core1/Server/LICENSE",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -381,16 +339,17 @@
   </component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/Server/LICENSE" />
       <recent name="C:\Users\thatg\IdeaProjects\core\Device\Communicator" />
       <recent name="C:\Users\thatg\IdeaProjects\core" />
       <recent name="C:\Users\thatg\IdeaProjects\core\Device" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/Device/Communicator/LICENSE/licenses" />
+      <recent name="$PROJECT_DIR$/Device/Communicator/LICENSE" />
+      <recent name="$PROJECT_DIR$/Device/Communicator/MockitoLicense" />
       <recent name="$PROJECT_DIR$/Server/src/test/java/IoTFleetManagment/test/agent" />
       <recent name="C:\Users\thatg\IdeaProjects\core\Device\Communicator\src\main\java" />
-      <recent name="C:\Users\thatg\IdeaProjects\core\Device\Communicator\src" />
-      <recent name="C:\Users\thatg\IdeaProjects\core\Server" />
-      <recent name="C:\Users\thatg\IdeaProjects\core\Device\Updater" />
     </key>
     <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
       <recent name="" />
@@ -405,7 +364,7 @@
       </set>
     </option>
   </component>
-  <component name="RunManager" selected="JUnit.All in Communicator">
+  <component name="RunManager" selected="JUnit.All in core">
     <configuration name="AgentControllerTest.testRegisterAgentForUser_NoAuthentication_DirectCall" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="core" />
       <extension name="coverage">
@@ -507,8 +466,8 @@
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="JUnit.All in Communicator" />
         <item itemvalue="JUnit.All in core" />
+        <item itemvalue="JUnit.All in Communicator" />
         <item itemvalue="JUnit.AgentControllerTest.testRegisterAgentForUser_NoAuthentication_DirectCall" />
         <item itemvalue="JUnit.java in Communicator" />
         <item itemvalue="JUnit.SimulatedDeviceServiceTest.testSendUpdateStatus_Failure" />

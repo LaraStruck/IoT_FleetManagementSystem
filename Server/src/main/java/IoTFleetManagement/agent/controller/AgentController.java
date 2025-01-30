@@ -179,6 +179,13 @@ public class AgentController {
         return ResponseEntity.status(HttpStatus.NOT_FOUND).body("Resource not found");
     }
 
+    /**
+     * Handles the authentication of an agent and returns a token if the credentials are valid.
+     *
+     * @param request the request containing the agent ID and secret key for authentication.
+     * @return a ResponseEntity containing a map with the agent ID and token if authentication is successful;
+     *         returns an error response if the agent is not found or authentication fails.
+     */
     @PostMapping("/getToken")
     public ResponseEntity<?> getTokenAgent(@RequestBody AgentRegistrationRequest request) {
         try {

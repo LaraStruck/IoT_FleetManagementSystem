@@ -67,9 +67,9 @@ public class CommunicatorService implements ApplicationListener<ApplicationReady
             try {
                 logger.info("Checking if device is already registered: {} (Attempt {})", communicator.getDeviceId(), retryCount + 1);
                 ResponseEntity<Boolean> checkResponse = restTemplate.getForEntity(
-                        backendUrl + "/" + communicator.getDeviceId() + "/exists", Boolean.class
+                         backendUrl + "/" + communicator.getDeviceId() + "/exists", Boolean.class
                 );
-
+                logger.info("Lara" + checkResponse.toString());
                 if (Boolean.TRUE.equals(checkResponse.getBody())) {
                     logger.info("Device already registered: {}", communicator.getDeviceId());
                     ResponseEntity<Map> response = restTemplate.postForEntity(backendUrl + "/getToken", request, Map.class);
