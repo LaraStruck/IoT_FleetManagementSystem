@@ -222,7 +222,7 @@ class CommunicatorServiceTest {
 
         verify(restTemplate).exchange(eq(spyService.updaterUrl), eq(HttpMethod.PUT), any(HttpEntity.class), eq(String.class));
 
-        verify(spyService, times(1)).sendUpdateState(true);
+        verify(spyService, times(1)).sendUpdateStatus(true);
     }
 
     @Test
@@ -235,6 +235,6 @@ class CommunicatorServiceTest {
 
         spyService.sendUpdateRequestToUpdater("https://example.com/registry", "test-image", "v1.0");
 
-        verify(spyService, times(1)).sendUpdateState(false);
+        verify(spyService, times(1)).sendUpdateStatus(false);
     }
 }
