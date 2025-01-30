@@ -6,7 +6,7 @@ services:
       dockerfile: Server/Dockerfile
     container_name: server-app
     ports:
-      - "8443:8443"
+      - "443:8443"
     volumes:
       - ./src/main/resources/keystore.p12:/app/keystore.p12
     environment:

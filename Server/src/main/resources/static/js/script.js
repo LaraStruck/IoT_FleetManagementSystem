@@ -555,7 +555,7 @@ async function pollAgentStatus() {
 
         try {
             // Fetch the status from the backend
-            const response = await fetch(`https://localhost:8443/agents/${agentId}/status`, {
+            const response = await fetch(`https://cnaccep1.fim.uni-passau.de/agents/${agentId}/status`, {
                 method: 'GET',
                 credentials: 'include',
             });
