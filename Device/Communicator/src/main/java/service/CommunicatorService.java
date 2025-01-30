@@ -16,6 +16,9 @@ import java.util.HashMap;
 import java.util.Map;
 
 /**
+ * Service for handling simulated IoT device communication, registration, and updates.
+ * Now using configurable environment variables for flexibility.
+ *
  * @author Lara
  * @author Jasmin1707
  */
@@ -30,20 +33,26 @@ public class CommunicatorService implements ApplicationListener<ApplicationReady
     private final Communicator communicator = new Communicator(deviceId, secretKey);
 
     @Value("${communicator.backend.url}")
-    String backendUrl;
+    private String backendUrl;
 
     @Value("${communicator.updater.url}")
-    String updaterUrl;
+     String updaterUrl;
 
     @Value("${communicator.led.url}")
     private String ledUrl;
+
+    @Value("${communicator.heartbeat.interval:10000}")
+    private long heartbeatInterval;
+
+    @Value("${communicator.update.interval:20000}")
+    private long updateCheckInterval;
 
     private boolean isRegistered = false;
     private String token = null;
 
     public CommunicatorService(RestTemplate restTemplate) {
         this.restTemplate = restTemplate;
-        logger.info("SimulatedDeviceService initialized");
+        logger.info("CommunicatorService initialized with Backend URL: {}", backendUrl);
     }
 
     @Override
@@ -51,7 +60,6 @@ public class CommunicatorService implements ApplicationListener<ApplicationReady
         logger.info("Application is ready, attempting to register device.");
         sendLedStatus("registration");
         registerDevice();
-        logger.info("Sending initial heartbeat after registration attempt.");
         sendHeartbeat();
     }
 
@@ -72,32 +80,14 @@ public class CommunicatorService implements ApplicationListener<ApplicationReady
                 logger.info("Lara" + checkResponse.toString());
                 if (Boolean.TRUE.equals(checkResponse.getBody())) {
                     logger.info("Device already registered: {}", communicator.getDeviceId());
-                    ResponseEntity<Map> response = restTemplate.postForEntity(backendUrl + "/getToken", request, Map.class);
-                    Map responseBody = response.getBody();
-                    if (responseBody != null && responseBody.containsKey("token")) {
-                        String token = (String) responseBody.get("token");
-                        communicator.setJwtToken(token);
-                        this.token = token;
-                        logger.info("Device successfully reconnected");
-                    }
-                    isRegistered = true;
-                    sendLedStatus("successful");
-                    break;
+                    fetchAuthToken(request);
+                    return;
                 }
+
                 logger.debug("Device not registered, sending registration request...");
                 ResponseEntity<Map> response = restTemplate.postForEntity(backendUrl + "/register", request, Map.class);
-                Map responseBody = response.getBody();
-                logger.debug("Registration response body: {}", responseBody);
-                if (responseBody != null && responseBody.containsKey("token")) {
-                    String token = (String) responseBody.get("token");
-                    communicator.setJwtToken(token);
-                    this.token = token;
-                    logger.info("Device registered successfully");
-                    isRegistered = true;
-                    sendLedStatus("successful");
-                } else {
-                    throw new RuntimeException("Registration response does not contain a valid token.");
-                }
+                processRegistrationResponse(response);
+
             } catch (Exception e) {
                 logger.error("Failed to register device. Retrying... ({})", ++retryCount, e);
                 sendLedStatus("unsuccessful");
@@ -110,7 +100,26 @@ public class CommunicatorService implements ApplicationListener<ApplicationReady
         }
     }
 
-    @Scheduled(fixedRate = 10000)
+    private void fetchAuthToken(Map<String, Object> request) {
+        ResponseEntity<Map> response = restTemplate.postForEntity(backendUrl + "/getToken", request, Map.class);
+        processRegistrationResponse(response);
+    }
+
+    private void processRegistrationResponse(ResponseEntity<Map> response) {
+        Map responseBody = response.getBody();
+        if (responseBody != null && responseBody.containsKey("token")) {
+            String token = (String) responseBody.get("token");
+            communicator.setJwtToken(token);
+            this.token = token;
+            isRegistered = true;
+            sendLedStatus("successful");
+            logger.info("Device successfully registered/reconnected.");
+        } else {
+            throw new RuntimeException("Registration response does not contain a valid token.");
+        }
+    }
+
+    @Scheduled(fixedRateString = "${communicator.heartbeat.interval}")
     public void sendHeartbeat() {
         logger.info("Heartbeat triggered.");
         if (!isRegistered) {
@@ -119,15 +128,13 @@ public class CommunicatorService implements ApplicationListener<ApplicationReady
             return;
         }
 
-        logger.debug("Preparing heartbeat request for device: {}", communicator.getDeviceId());
         Map<String, Object> request = Map.of("online", true);
-
         HttpHeaders headers = new HttpHeaders();
         headers.add("Authorization", "Bearer " + token);
         HttpEntity<Map<String, Object>> entity = new HttpEntity<>(request, headers);
 
         try {
-            restTemplate.put(backendUrl + "/status" + "/" + communicator.getDeviceId(), entity);
+            restTemplate.put(backendUrl + "/status/" + communicator.getDeviceId(), entity);
             logger.info("Heartbeat sent for agent: {}", communicator.getDeviceId());
             sendLedStatus("online");
         } catch (Exception e) {
@@ -136,7 +143,7 @@ public class CommunicatorService implements ApplicationListener<ApplicationReady
         }
     }
 
-    @Scheduled(fixedRate = 20000)
+    @Scheduled(fixedRateString = "${communicator.update.interval}")
     public void checkForUpdate() {
         if (!isRegistered) return;
 
@@ -145,11 +152,12 @@ public class CommunicatorService implements ApplicationListener<ApplicationReady
             ResponseEntity<Map> response = restTemplate.getForEntity(url, Map.class);
             if (response.getStatusCode().is2xxSuccessful() && response.getBody() != null) {
                 Map<String, Object> responseBody = response.getBody();
-                if ((Boolean) responseBody.get("status")) {
-                    String registryUrl = (String) responseBody.get("registry_url");
-                    String imageName = (String) responseBody.get("image_name");
-                    String tag = (String) responseBody.get("tag");
-                    sendUpdateRequestToUpdater(registryUrl, imageName, tag);
+                if (Boolean.TRUE.equals(responseBody.get("status"))) {
+                    sendUpdateRequestToUpdater(
+                            (String) responseBody.get("registry_url"),
+                            (String) responseBody.get("image_name"),
+                            (String) responseBody.get("tag")
+                    );
                 }
             }
         } catch (Exception e) {
@@ -158,54 +166,41 @@ public class CommunicatorService implements ApplicationListener<ApplicationReady
     }
 
     public void sendUpdateRequestToUpdater(String registryUrl, String imageName, String tag) {
-        Map<String, String> requestBody = new HashMap<>();
-        requestBody.put("registry_url", registryUrl);
-        requestBody.put("image_name", imageName);
-        requestBody.put("tag", tag);
+        Map<String, String> requestBody = Map.of(
+                "registry_url", registryUrl,
+                "image_name", imageName,
+                "tag", tag
+        );
 
         HttpHeaders headers = new HttpHeaders();
         headers.setContentType(MediaType.APPLICATION_JSON);
-
         HttpEntity<Map<String, String>> requestEntity = new HttpEntity<>(requestBody, headers);
 
         try {
-            ResponseEntity<String> response = restTemplate.exchange(
-                    updaterUrl,
-                    HttpMethod.PUT,
-                    requestEntity,
-                    String.class
-            );
-
-            if (response.getStatusCode().is2xxSuccessful()) {
-                logger.info("Firmware update triggered successfully.");
-                sendLedStatus("updating");
-                sendUpdateState(true);
-            } else {
-                logger.warn("Firmware update failed. Status: {}", response.getStatusCode());
-                sendLedStatus("unsuccessful");
-                sendUpdateState(false);
-            }
+            ResponseEntity<String> response = restTemplate.exchange(updaterUrl, HttpMethod.PUT, requestEntity, String.class);
+            boolean success = response.getStatusCode().is2xxSuccessful();
+            sendLedStatus(success ? "updating" : "unsuccessful");
+            sendUpdateStatus(success);
         } catch (Exception e) {
             logger.error("Error sending update request to updater: {}", e.getMessage());
             sendLedStatus("unsuccessful");
-            sendUpdateState(false);
+            sendUpdateStatus(false);
         }
     }
 
-    public void sendUpdateState(boolean success) {
+    public void sendUpdateStatus(boolean success) {
         String statusUrl = backendUrl + "/" + communicator.getDeviceId() + "/update-status";
-
-        Map<String, Object> requestBody = new HashMap<>();
-        requestBody.put("status", success ? "success" : "failure");
-        requestBody.put("deviceId", communicator.getDeviceId());
+        Map<String, Object> requestBody = Map.of(
+                "status", success ? "success" : "failure",
+                "deviceId", communicator.getDeviceId()
+        );
 
         HttpHeaders headers = new HttpHeaders();
         headers.setContentType(MediaType.APPLICATION_JSON);
-
         HttpEntity<Map<String, Object>> requestEntity = new HttpEntity<>(requestBody, headers);
 
         try {
-            ResponseEntity<String> response = restTemplate.exchange(statusUrl, HttpMethod.PUT, requestEntity, String.class);
+            restTemplate.exchange(statusUrl, HttpMethod.PUT, requestEntity, String.class);
             logger.info("Update status sent to server: {}", success ? "success" : "failure");
         } catch (Exception e) {
             logger.error("Failed to send update status: {}", e.getMessage());
@@ -216,11 +211,10 @@ public class CommunicatorService implements ApplicationListener<ApplicationReady
         Map<String, String> requestBody = Map.of("status", status);
         HttpHeaders headers = new HttpHeaders();
         headers.setContentType(MediaType.APPLICATION_JSON);
-
         HttpEntity<Map<String, String>> requestEntity = new HttpEntity<>(requestBody, headers);
 
         try {
-            ResponseEntity<String> response = restTemplate.postForEntity(ledUrl, requestEntity, String.class);
+            restTemplate.postForEntity(ledUrl, requestEntity, String.class);
             logger.info("LED status updated: {}", status);
         } catch (Exception e) {
             logger.error("Failed to update LED status: {}", e.getMessage());
