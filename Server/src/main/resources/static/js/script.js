@@ -3,7 +3,6 @@
 *   by the user.
 *
 * @author streitwies
-* @author jasmin1707
 */
 
 // will be called in index.html (when at least two languages are available)
@@ -174,7 +173,7 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
-    //added by me
+    //@author jasmin1707
     // Add new agent popup functionality
     const addAgentForm = document.getElementById('add-agent-form');
     if (addAgentForm) {
@@ -532,6 +531,7 @@ async function confirmUpdate(agentId) {
     }
 }
 
+//@author jasmin1707
 // Dynamically add an agent to the grid
 function addAgentToGrid(agent) {
     const gridContainer = document.getElementById('agents-grid');
@@ -730,6 +730,7 @@ document.addEventListener('DOMContentLoaded', () => {
         uiNameInput.focus(); // Focus on the input
     });
 
+    //@author jasmin1707
     // Save the updated uiName
     saveUiNameBtn.addEventListener('click', async (event) => {
         event.preventDefault();
