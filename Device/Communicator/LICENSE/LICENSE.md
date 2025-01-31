@@ -35,6 +35,7 @@ org.springframework.boot:spring-boot-maven-plugin (${spring-boot.version}) – A
 org.apache.maven.plugins:maven-compiler-plugin (3.11.0) – Apache License 2.0
 
 org.jacoco:jacoco-maven-plugin (0.8.10) – Eclipse Public License (EPL) 1.0
+Mokito (latest) – MIT license
 
 License Compliance
 
