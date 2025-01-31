@@ -4,8 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="498eea32-823b-4fcd-a2ce-b20d6bdf2399" name="Changes" comment="Leds work on the Device.">
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources/77609431-d3d8-4061-b178-21cd41b60b6a.xml" beforeDir="false" />
+    <list default="true" id="498eea32-823b-4fcd-a2ce-b20d6bdf2399" name="Changes" comment="Adjusted author tags.">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Server/Docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/Server/Docker-compose.yml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -501,14 +501,6 @@
       <workItem from="1738066029569" duration="12879000" />
       <workItem from="1738225331969" duration="3857000" />
     </task>
-    <task id="LOCAL-00026" summary="edited pom.exe so Server builds.">
-      <option name="closed" value="true" />
-      <created>1736985846396</created>
-      <option name="number" value="00026" />
-      <option name="presentableId" value="LOCAL-00026" />
-      <option name="project" value="LOCAL" />
-      <updated>1736985846396</updated>
-    </task>
     <task id="LOCAL-00027" summary="Added docker-compose for Device.&#10;Expanded DeviceService.">
       <option name="closed" value="true" />
       <created>1737034867308</created>
@@ -893,7 +885,15 @@
       <option name="project" value="LOCAL" />
       <updated>1738246432271</updated>
     </task>
-    <option name="localTasksCounter" value="75" />
+    <task id="LOCAL-00075" summary="Adjusted author tags.">
+      <option name="closed" value="true" />
+      <created>1738306718064</created>
+      <option name="number" value="00075" />
+      <option name="presentableId" value="LOCAL-00075" />
+      <option name="project" value="LOCAL" />
+      <updated>1738306718065</updated>
+    </task>
+    <option name="localTasksCounter" value="76" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -933,7 +933,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="debugging server-side docker compose" />
     <MESSAGE value="debugging device-side docker compose" />
     <MESSAGE value="Login as Admin works now." />
     <MESSAGE value="Added the /update-status endpoint, which was mentioned in the SimulatedDeviceService" />
@@ -958,7 +957,8 @@
     <MESSAGE value="changed coverage in yml" />
     <MESSAGE value="basic functionality for leds." />
     <MESSAGE value="Leds work on the Device." />
-    <option name="LAST_COMMIT_MESSAGE" value="Leds work on the Device." />
+    <MESSAGE value="Adjusted author tags." />
+    <option name="LAST_COMMIT_MESSAGE" value="Adjusted author tags." />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
