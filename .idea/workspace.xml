@@ -1,0 +1,1003 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="498eea32-823b-4fcd-a2ce-b20d6bdf2399" name="Changes" comment="Adjusted author tags.">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Server/Docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/Server/Docker-compose.yml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Dockerfile" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Merge.Settings">
+    <option name="BRANCH" value="origin/develop" />
+  </component>
+  <component name="Git.Rebase.Settings">
+    <option name="NEW_BASE" value="origin/develop" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="hot-fix-device-registration" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitLabMergeRequestFiltersHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPENED&quot;,
+    &quot;assignee&quot;: {
+      &quot;type&quot;: &quot;org.jetbrains.plugins.gitlab.mergerequest.ui.filters.GitLabMergeRequestsFiltersValue.MergeRequestsMemberFilterValue.MergeRequestsAssigneeFilterValue&quot;,
+      &quot;username&quot;: &quot;schroeder&quot;,
+      &quot;fullname&quot;: &quot;Nico Schroeder&quot;
+    }
+  }
+}</component>
+  <component name="GitLabMergeRequestsSettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;first&quot;: &quot;https://git.fim.uni-passau.de/ep/ws24_25/team_1/fleetmanagementsystem/core.git&quot;,
+    &quot;second&quot;: &quot;499eba05-1c39-45d2-98bc-c23fbee37a19&quot;
+  }
+}</component>
+  <component name="JpbToolWindowState">
+    <option name="isToolWindowVisible" value="false" />
+  </component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="2oL9BdxyogHuEIEPJ8sODHICFLU" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+    <option name="showScratchesAndConsoles" value="false" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Docker.Communicator/Docker-compose.yml.simulated-device: Compose Deployment.executor": "Run",
+    "Docker.Communicator/Docker-compose.yml: Compose Deployment.executor": "Run",
+    "Docker.Communicator/Dockerfile (1).executor": "Run",
+    "Docker.Communicator/Dockerfile.executor": "Run",
+    "Docker.Dockerfile.executor": "Run",
+    "Docker.Server/Docker-compose.yml.app: Compose Deployment.executor": "Run",
+    "Docker.Server/Docker-compose.yml: Compose Deployment.executor": "Run",
+    "Docker.Server/Dockerfile.executor": "Run",
+    "Docker.Updater.updater: Compose Deployment.executor": "Run",
+    "Docker.Updater/Dockerfile.executor": "Run",
+    "Docker.Updater: Compose Deployment.executor": "Run",
+    "JUnit.AdminInvitationControllerTest.executor": "Run",
+    "JUnit.AdminInvitationServiceTest.executor": "Run",
+    "JUnit.AdminInvitationServiceTest.testCreateInvitationToken.executor": "Run",
+    "JUnit.AgentControllerTest.executor": "Run",
+    "JUnit.AgentControllerTest.testApplyActionToAgent_UnknownAction.executor": "Run",
+    "JUnit.AgentControllerTest.testApplyActionToAgent_UpdateAction.executor": "Run",
+    "JUnit.AgentControllerTest.testApplyActionToAgents_AllAgentsFound.executor": "Run",
+    "JUnit.AgentControllerTest.testApplyActionToAgents_EmptyDevices.executor": "Run",
+    "JUnit.AgentControllerTest.testApplyActionToAgents_MissingAction.executor": "Run",
+    "JUnit.AgentControllerTest.testApplyActionToAgents_ServiceThrowsException.executor": "Run",
+    "JUnit.AgentControllerTest.testApplyActionToAgents_SomeAgentsNotFound.executor": "Run",
+    "JUnit.AgentControllerTest.testAssignFirmwareToAgent_ServiceThrowsException.executor": "Run",
+    "JUnit.AgentControllerTest.testAssignFirmwareToAgent_ServiceThrowsException_DirectCall.executor": "Run",
+    "JUnit.AgentControllerTest.testAssignFirmwareToAgent_Success.executor": "Run",
+    "JUnit.AgentControllerTest.testAssignTagsToAgent_NotFound.executor": "Run",
+    "JUnit.AgentControllerTest.testAssignTagsToAgent_Success.executor": "Run",
+    "JUnit.AgentControllerTest.testCheckForFirmwareUpdate_DifferentTagButNoUpdate.executor": "Run",
+    "JUnit.AgentControllerTest.testCheckForFirmwareUpdate_DifferentTagUpdateNeeded.executor": "Run",
+    "JUnit.AgentControllerTest.testCheckForFirmwareUpdate_FirmwareVersionNull_UpdateNeeded.executor": "Run",
+    "JUnit.AgentControllerTest.testCheckForFirmwareUpdate_NewFirmwareIsNull.executor": "Run",
+    "JUnit.AgentControllerTest.testCheckForFirmwareUpdate_SameTagNoUpdate.executor": "Run",
+    "JUnit.AgentControllerTest.testCheckForFirmwareUpdate_ServiceException.executor": "Run",
+    "JUnit.AgentControllerTest.testCreateTag_BlankName.executor": "Run",
+    "JUnit.AgentControllerTest.testCreateTag_NameIsNull.executor": "Run",
+    "JUnit.AgentControllerTest.testCreateTag_Success.executor": "Run",
+    "JUnit.AgentControllerTest.testFilterAgentsByTag_Found.executor": "Run",
+    "JUnit.AgentControllerTest.testFilterAgentsByTag_NotFound.executor": "Run",
+    "JUnit.AgentControllerTest.testGetAgentDetails_Found.executor": "Run",
+    "JUnit.AgentControllerTest.testGetAgentDetails_NotFound.executor": "Run",
+    "JUnit.AgentControllerTest.testGetAllAgents.executor": "Run",
+    "JUnit.AgentControllerTest.testGetTokenAgentInvalidCredentials.executor": "Run",
+    "JUnit.AgentControllerTest.testGetTokenAgentNotFound.executor": "Run",
+    "JUnit.AgentControllerTest.testGetTokenAgentSuccess.executor": "Run",
+    "JUnit.AgentControllerTest.testHandleNotFoundException.executor": "Run",
+    "JUnit.AgentControllerTest.testHandleNotFoundExceptionWithMockMvc.executor": "Run",
+    "JUnit.AgentControllerTest.testRegisterAgentAlreadyExists.executor": "Run",
+    "JUnit.AgentControllerTest.testRegisterAgentForUser.executor": "Run",
+    "JUnit.AgentControllerTest.testRegisterAgentForUser_NoAuthentication.executor": "Run",
+    "JUnit.AgentControllerTest.testRegisterAgentForUser_NoAuthentication_DirectCall.executor": "Run",
+    "JUnit.AgentControllerTest.testRegisterAgentForUser_NotAuthenticated.executor": "Run",
+    "JUnit.AgentControllerTest.testRegisterAgentForUser_NotAuthenticated_DirectCall.executor": "Run",
+    "JUnit.AgentControllerTest.testRegisterAgentIllegalArgumentException.executor": "Run",
+    "JUnit.AgentControllerTest.testRemoveAgentFromUser_AgentAlreadyUnassigned.executor": "Run",
+    "JUnit.AgentControllerTest.testRemoveAgentFromUser_AgentNotFound.executor": "Run",
+    "JUnit.AgentControllerTest.testRemoveAgentFromUser_Exception.executor": "Run",
+    "JUnit.AgentControllerTest.testRemoveAgentFromUser_Success.executor": "Run",
+    "JUnit.AgentControllerTest.testSetUpdateRequestFlag_NotFound.executor": "Run",
+    "JUnit.AgentControllerTest.testSetUpdateRequestFlag_Success.executor": "Run",
+    "JUnit.AgentControllerTest.testUpdateAgentFirmwareStatus_AgentNotFound.executor": "Run",
+    "JUnit.AgentControllerTest.testUpdateAgentFirmwareStatus_Failure.executor": "Run",
+    "JUnit.AgentControllerTest.testUpdateAgentFirmwareStatus_ServiceException.executor": "Run",
+    "JUnit.AgentControllerTest.testUpdateAgentFirmwareStatus_Success.executor": "Run",
+    "JUnit.AgentControllerTest.testUpdateAgentFirmwareStatus_UnknownStatus.executor": "Run",
+    "JUnit.AgentControllerTest.testUpdateAgentStatus.executor": "Run",
+    "JUnit.AgentControllerTest.testUpdateAgentStatusAgentNotFound.executor": "Run",
+    "JUnit.AgentControllerTest.testUpdateAgentStatusInternalServerError.executor": "Run",
+    "JUnit.AgentControllerTest.testUpdateAgentStatusInvalidRequestBody.executor": "Run",
+    "JUnit.AgentControllerTest.testUpdateAgentStatusInvalidToken.executor": "Run",
+    "JUnit.AgentServiceTest.executor": "Run",
+    "JUnit.AgentServiceTest.testAddAgent_AlreadyExists.executor": "Run",
+    "JUnit.AgentServiceTest.testAddAgent_InvalidAgentId.executor": "Run",
+    "JUnit.AgentServiceTest.testAddAgent_Success.executor": "Run",
+    "JUnit.AgentServiceTest.testAgentExists_ReturnsFalse.executor": "Run",
+    "JUnit.AgentServiceTest.testAgentExists_ReturnsTrue.executor": "Run",
+    "JUnit.AgentServiceTest.testAssignAgentToUser_AgentNotFound.executor": "Run",
+    "JUnit.AgentServiceTest.testAssignAgentToUser_Success.executor": "Run",
+    "JUnit.AgentServiceTest.testAssignAgentToUser_UserNotFound.executor": "Run",
+    "JUnit.AgentServiceTest.testAssignCategoriesToAgent_AgentNotFound.executor": "Run",
+    "JUnit.AgentServiceTest.testAssignCategoriesToAgent_InvalidCategoryIds.executor": "Run",
+    "JUnit.AgentServiceTest.testAssignCategoriesToAgent_Success.executor": "Run",
+    "JUnit.AgentServiceTest.testAssignFirmwareToAgent_AgentNotFound.executor": "Run",
+    "JUnit.AgentServiceTest.testAssignFirmwareToAgent_FirmwareNotFound.executor": "Run",
+    "JUnit.AgentServiceTest.testAssignFirmwareToAgent_Success.executor": "Run",
+    "JUnit.AgentServiceTest.testFindAgentsByCategory_MatchingAgents.executor": "Run",
+    "JUnit.AgentServiceTest.testFindAgentsByCategory_NoMatches.executor": "Run",
+    "JUnit.AgentServiceTest.testGenerateToken.executor": "Run",
+    "JUnit.AgentServiceTest.testGetAgentByAgentId_Found.executor": "Run",
+    "JUnit.AgentServiceTest.testGetAgentByAgentId_NotFound.executor": "Run",
+    "JUnit.AgentServiceTest.testGetAgentStatus_Found.executor": "Run",
+    "JUnit.AgentServiceTest.testGetAgentStatus_NotFound.executor": "Run",
+    "JUnit.AgentServiceTest.testGetAllAgents.executor": "Run",
+    "JUnit.AgentServiceTest.testIsUpdateAgentUpdateNeeded_AgentFound_False.executor": "Run",
+    "JUnit.AgentServiceTest.testIsUpdateAgentUpdateNeeded_AgentFound_True.executor": "Run",
+    "JUnit.AgentServiceTest.testIsUpdateAgentUpdateNeeded_AgentNotFound.executor": "Run",
+    "JUnit.AgentServiceTest.testRemoveUserFromAgent.executor": "Run",
+    "JUnit.AgentServiceTest.testSaveAgent.executor": "Run",
+    "JUnit.AgentServiceTest.testSetCurrentFirmwareAfterUpdate_Success.executor": "Run",
+    "JUnit.AgentServiceTest.testSetUpdateRequested_AgentNotFound.executor": "Run",
+    "JUnit.AgentServiceTest.testSetUpdateRequested_Success.executor": "Run",
+    "JUnit.AgentServiceTest.testUpdateAgentStatus_NotFound.executor": "Run",
+    "JUnit.AgentServiceTest.testUpdateAgentStatus_Success.executor": "Run",
+    "JUnit.AgentTest.executor": "Run",
+    "JUnit.All in Communicator.executor": "Coverage",
+    "JUnit.All in core (1) (org.example).executor": "Run",
+    "JUnit.All in core.executor": "Run",
+    "JUnit.AuthControllerTest.checkAuthenticationAnonymousUser.executor": "Run",
+    "JUnit.AuthControllerTest.checkAuthenticationSuccess.executor": "Run",
+    "JUnit.AuthControllerTest.checkAuthenticationUnauthenticated.executor": "Run",
+    "JUnit.AuthControllerTest.getUserAgentsAuthenticated.executor": "Run",
+    "JUnit.AuthControllerTest.getUserAgentsNoAuthentication.executor": "Run",
+    "JUnit.AuthControllerTest.getUserAgentsUnauthenticated.executor": "Run",
+    "JUnit.AuthControllerTest.logoutAuthenticatedUser.executor": "Run",
+    "JUnit.AuthControllerTest.logoutUnauthenticatedUser.executor": "Run",
+    "JUnit.AuthControllerTest.registerAdminAlreadyExists.executor": "Run",
+    "JUnit.AuthControllerTest.registerAdminInvalidToken.executor": "Run",
+    "JUnit.AuthControllerTest.registerAdminSuccess.executor": "Run",
+    "JUnit.AuthControllerTest.updateUiNameAuthenticatedSuccess.executor": "Run",
+    "JUnit.AuthControllerTest.updateUiNameInvalidInput.executor": "Run",
+    "JUnit.AuthControllerTest.updateUiNameNoAuthentication.executor": "Run",
+    "JUnit.AuthControllerTest.updateUiNameUnauthenticated.executor": "Run",
+    "JUnit.CustomUserDetailsTest.testIsAccountNonExpired.executor": "Run",
+    "JUnit.CustomUserDetailsTest.testIsAccountNonLocked.executor": "Run",
+    "JUnit.CustomUserDetailsTest.testIsCredentialsNonExpired.executor": "Run",
+    "JUnit.CustomUserDetailsTest.testIsEnabled.executor": "Run",
+    "JUnit.FirmwareVersionControllerTest.executor": "Run",
+    "JUnit.FirmwareVersionControllerTest.testAddFirmwareVersion.executor": "Run",
+    "JUnit.FirmwareVersionControllerTest.testGetAllFirmwareVersions.executor": "Run",
+    "JUnit.FirmwareVersionControllerTest.testGetAllFirmwareVersionsEmpty.executor": "Run",
+    "JUnit.FirmwareVersionControllerTest.testGetLatestFirmwareVersion.executor": "Run",
+    "JUnit.FirmwareVersionServiceTest.testAddFirmwareVersion.executor": "Run",
+    "JUnit.FirmwareVersionServiceTest.testGetAllFirmwareVersions.executor": "Run",
+    "JUnit.FirmwareVersionServiceTest.testGetLatestFirmwareVersion.executor": "Run",
+    "JUnit.FirmwareVersionServiceTest.testGetLatestFirmwareVersionThrowsExceptionWhenNoFirmware.executor": "Run",
+    "JUnit.FirmwareVersionTest.testAllArgsConstructor.executor": "Run",
+    "JUnit.FirmwareVersionTest.testEqualsAndHashCode.executor": "Run",
+    "JUnit.FirmwareVersionTest.testNoArgsConstructor.executor": "Run",
+    "JUnit.FirmwareVersionTest.testNotEquals.executor": "Run",
+    "JUnit.FirmwareVersionTest.testSettersAndGetters.executor": "Run",
+    "JUnit.FirmwareVersionTest.testToString.executor": "Run",
+    "JUnit.JwtUtilTest.executor": "Run",
+    "JUnit.SimulatedDeviceControllerTest.executor": "Run",
+    "JUnit.SimulatedDeviceControllerTest.testGetStatus.executor": "Run",
+    "JUnit.SimulatedDeviceControllerTest.testSetup.executor": "Run",
+    "JUnit.SimulatedDeviceServiceTest.executor": "Run",
+    "JUnit.SimulatedDeviceServiceTest.testCheckForUpdate_NoUpdateNeeded.executor": "Run",
+    "JUnit.SimulatedDeviceServiceTest.testCheckForUpdate_Success.executor": "Run",
+    "JUnit.SimulatedDeviceServiceTest.testOnApplicationEvent_RegistrationFails.executor": "Run",
+    "JUnit.SimulatedDeviceServiceTest.testOnApplicationEvent_SuccessfulRegistration.executor": "Run",
+    "JUnit.SimulatedDeviceServiceTest.testPerformUpdate_Exception.executor": "Run",
+    "JUnit.SimulatedDeviceServiceTest.testPerformUpdate_Failure.executor": "Run",
+    "JUnit.SimulatedDeviceServiceTest.testPerformUpdate_Success.executor": "Run",
+    "JUnit.SimulatedDeviceServiceTest.testSendHeartbeat_NotRegistered.executor": "Run",
+    "JUnit.SimulatedDeviceServiceTest.testSendHeartbeat_Success.executor": "Run",
+    "JUnit.SimulatedDeviceServiceTest.testSendUpdateRequestToUpdater_Exception.executor": "Run",
+    "JUnit.SimulatedDeviceServiceTest.testSendUpdateRequestToUpdater_Failure_Non2xxStatus.executor": "Run",
+    "JUnit.SimulatedDeviceServiceTest.testSendUpdateRequestToUpdater_Success.executor": "Run",
+    "JUnit.SimulatedDeviceServiceTest.testSendUpdateStatus_Failure.executor": "Run",
+    "JUnit.SimulatedDeviceServiceTest.testSendUpdateStatus_Success.executor": "Run",
+    "JUnit.SimulatedDeviceTest.executor": "Run",
+    "JUnit.UserServiceTest.testRegisterAdminEmailAlreadyExists.executor": "Run",
+    "JUnit.UserServiceTest.testRegisterAdminRoleNotFound.executor": "Run",
+    "JUnit.UserServiceTest.testRegisterAdminSuccess.executor": "Run",
+    "JUnit.UserServiceTest.testRegisterAdminUsernameAlreadyExists.executor": "Run",
+    "JUnit.UserServiceTest.testUpdateUiNameSuccess.executor": "Run",
+    "JUnit.UserServiceTest.testUpdateUiNameUserNotFound.executor": "Run",
+    "JUnit.UserTest.testGetUiName.executor": "Run",
+    "JUnit.UserTest.testSetUiName.executor": "Run",
+    "JUnit.java in Communicator.executor": "Run",
+    "JUnit.java in core (1) (org.example).executor": "Run",
+    "JUnit.test in core (1) (org.example).executor": "Coverage",
+    "Maven.Communicator [test].executor": "Run",
+    "Maven.core [package].executor": "Run",
+    "Maven.myproject-parent [test].executor": "Run",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Spring Boot.IoTApp.executor": "Run",
+    "Spring Boot.LoginApp.executor": "Run",
+    "Spring Boot.LoginAppWithDocker.executor": "Run",
+    "com.codeium.enabled": "true",
+    "git-widget-placeholder": "develop",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/thatg/IdeaProjects/core/Device/Updater",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/thatg/IdeaProjects/core/Device/Updater/src/Main.java",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "run.configurations.included.in.services": "true",
+    "settings.editor.selected.configurable": "Errors",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "mariadb"
+    ]
+  }
+}]]></component>
+  <component name="RdControllerToolWindowsLayoutState" isNewUi="true">
+    <layout>
+      <window_info id="Bookmarks" side_tool="true" />
+      <window_info id="ORM" side_tool="true" />
+      <window_info id="Merge Requests" />
+      <window_info id="Commit_Guest" show_stripe_button="false" />
+      <window_info id="Pull Requests" />
+      <window_info id="Learn" />
+      <window_info active="true" content_ui="combo" id="Project" order="0" visible="true" weight="0.33033141" />
+      <window_info id="Commit" order="1" weight="0.25" />
+      <window_info id="Structure" order="2" side_tool="true" weight="0.25" />
+      <window_info anchor="bottom" id="Database Changes" />
+      <window_info anchor="bottom" id="TypeScript" />
+      <window_info anchor="bottom" id="Profiler" />
+      <window_info anchor="bottom" id="Build" />
+      <window_info anchor="bottom" id="TODO" />
+      <window_info anchor="bottom" id="File Transfer" />
+      <window_info anchor="bottom" id="Version Control" order="0" />
+      <window_info anchor="bottom" id="Problems" order="1" />
+      <window_info anchor="bottom" id="Problems View" order="2" />
+      <window_info active="true" anchor="bottom" id="Terminal" order="3" visible="true" weight="0.32940447" />
+      <window_info anchor="bottom" id="Services" order="4" />
+      <window_info anchor="right" id="Endpoints" />
+      <window_info anchor="right" id="Coverage" side_tool="true" />
+      <window_info anchor="right" id="Beans" />
+      <window_info anchor="right" content_ui="combo" id="Notifications" order="0" weight="0.25" />
+      <window_info anchor="right" id="AIAssistant" order="1" weight="0.25" />
+      <window_info anchor="right" id="Database" order="2" weight="0.25" />
+      <window_info anchor="right" id="Gradle" order="3" weight="0.25" />
+      <window_info anchor="right" id="Maven" order="4" weight="0.25" />
+    </layout>
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\thatg\IdeaProjects\core\Device\Communicator" />
+      <recent name="C:\Users\thatg\IdeaProjects\core" />
+      <recent name="C:\Users\thatg\IdeaProjects\core\Device" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/Server/src/test/java/IoTFleetManagment/test/agent" />
+      <recent name="C:\Users\thatg\IdeaProjects\core\Device\Communicator\src\main\java" />
+      <recent name="C:\Users\thatg\IdeaProjects\core\Device\Communicator\src" />
+      <recent name="C:\Users\thatg\IdeaProjects\core\Server" />
+      <recent name="C:\Users\thatg\IdeaProjects\core\Device\Updater" />
+    </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="configurationTypes">
+      <set>
+        <option value="MicronautRunConfigurationType" />
+        <option value="QuarkusRunConfigurationType" />
+        <option value="SpringBootApplicationConfigurationType" />
+      </set>
+    </option>
+  </component>
+  <component name="RunManager" selected="JUnit.All in Communicator">
+    <configuration name="AgentControllerTest.testRegisterAgentForUser_NoAuthentication_DirectCall" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="core" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="IoTFleetManagment.test.agent.controller.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="IoTFleetManagment.test.agent.controller" />
+      <option name="MAIN_CLASS_NAME" value="IoTFleetManagment.test.agent.controller.AgentControllerTest" />
+      <option name="METHOD_NAME" value="testRegisterAgentForUser_NoAuthentication_DirectCall" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="All in Communicator" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Communicator" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="TEST_OBJECT" value="package" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="All in core" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="core" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="TEST_OBJECT" value="package" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SimulatedDeviceServiceTest.testSendUpdateStatus_Failure" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Communicator" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="service.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="service" />
+      <option name="MAIN_CLASS_NAME" value="service.SimulatedDeviceServiceTest" />
+      <option name="METHOD_NAME" value="testSendUpdateStatus_Failure" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="java in Communicator" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Communicator" />
+      <option name="TEST_OBJECT" value="directory" />
+      <dir value="$PROJECT_DIR$/Device/Communicator/src/test/java" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CommunicatorMain" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="Communicator" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="app.CommunicatorMain" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="IoTApp (1)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="Communicator" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="IoTApp" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="IoTApp" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="core" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="IoTFleetManagement.IoTApp" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="docker-deploy" factoryName="docker-compose.yml" temporary="true">
+      <deployment type="docker-compose.yml">
+        <settings />
+      </deployment>
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="docker-deploy" factoryName="dockerfile" temporary="true">
+      <deployment type="dockerfile">
+        <settings />
+      </deployment>
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="JUnit.AgentControllerTest.testRegisterAgentForUser_NoAuthentication_DirectCall" />
+      <item itemvalue="JUnit.All in core" />
+      <item itemvalue="JUnit.java in Communicator" />
+      <item itemvalue="JUnit.All in Communicator" />
+      <item itemvalue="JUnit.SimulatedDeviceServiceTest.testSendUpdateStatus_Failure" />
+      <item itemvalue="Spring Boot.CommunicatorMain" />
+      <item itemvalue="Spring Boot.IoTApp (1)" />
+      <item itemvalue="Spring Boot.IoTApp" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.All in Communicator" />
+        <item itemvalue="JUnit.All in core" />
+        <item itemvalue="JUnit.AgentControllerTest.testRegisterAgentForUser_NoAuthentication_DirectCall" />
+        <item itemvalue="JUnit.java in Communicator" />
+        <item itemvalue="JUnit.SimulatedDeviceServiceTest.testSendUpdateStatus_Failure" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9f38398b9061-39b83d9b5494-intellij.indexing.shared.core-IU-241.19416.15" />
+        <option value="bundled-js-predefined-1d06a55b98c1-0b3e54e931b4-JavaScript-IU-241.19416.15" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="498eea32-823b-4fcd-a2ce-b20d6bdf2399" name="Changes" comment="" />
+      <created>1730637855778</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1730637855778</updated>
+      <workItem from="1730637857452" duration="1874000" />
+      <workItem from="1730639742380" duration="8317000" />
+      <workItem from="1730762121581" duration="13485000" />
+      <workItem from="1730841850331" duration="305000" />
+      <workItem from="1730901653928" duration="16983000" />
+      <workItem from="1730990052548" duration="2034000" />
+      <workItem from="1731018901504" duration="2116000" />
+      <workItem from="1731021232070" duration="443000" />
+      <workItem from="1731061891774" duration="193000" />
+      <workItem from="1731062535606" duration="4977000" />
+      <workItem from="1731670774320" duration="58000" />
+      <workItem from="1731927744056" duration="628000" />
+      <workItem from="1732122931992" duration="684000" />
+      <workItem from="1732273711837" duration="2278000" />
+      <workItem from="1732798085728" duration="3790000" />
+      <workItem from="1733819022430" duration="3002000" />
+      <workItem from="1734346547491" duration="18469000" />
+      <workItem from="1734697021342" duration="23763000" />
+      <workItem from="1736731609401" duration="69000" />
+      <workItem from="1736731710339" duration="388000" />
+      <workItem from="1736732103226" duration="7315000" />
+      <workItem from="1737199751011" duration="38892000" />
+      <workItem from="1737458928555" duration="3230000" />
+      <workItem from="1738066029569" duration="12879000" />
+      <workItem from="1738225331969" duration="3857000" />
+    </task>
+    <task id="LOCAL-00027" summary="Added docker-compose for Device.&#10;Expanded DeviceService.">
+      <option name="closed" value="true" />
+      <created>1737034867308</created>
+      <option name="number" value="00027" />
+      <option name="presentableId" value="LOCAL-00027" />
+      <option name="project" value="LOCAL" />
+      <updated>1737034867308</updated>
+    </task>
+    <task id="LOCAL-00028" summary="Added docker-compose for Device.&#10;Expanded DeviceService.">
+      <option name="closed" value="true" />
+      <created>1737035014829</created>
+      <option name="number" value="00028" />
+      <option name="presentableId" value="LOCAL-00028" />
+      <option name="project" value="LOCAL" />
+      <updated>1737035014829</updated>
+    </task>
+    <task id="LOCAL-00029" summary="Fixed network starting in docker-compose for Device">
+      <option name="closed" value="true" />
+      <created>1737044862652</created>
+      <option name="number" value="00029" />
+      <option name="presentableId" value="LOCAL-00029" />
+      <option name="project" value="LOCAL" />
+      <updated>1737044862652</updated>
+    </task>
+    <task id="LOCAL-00030" summary="commiting unversioned files.&#10;&#10;Co-authored-by: lara &lt;struck08@ads.uni-passau.de&gt;">
+      <option name="closed" value="true" />
+      <created>1737059941280</created>
+      <option name="number" value="00030" />
+      <option name="presentableId" value="LOCAL-00030" />
+      <option name="project" value="LOCAL" />
+      <updated>1737059941281</updated>
+    </task>
+    <task id="LOCAL-00031" summary="commiting xml files.&#10;&#10;Co-authored-by: lara &lt;struck08@ads.uni-passau.de&gt;">
+      <option name="closed" value="true" />
+      <created>1737059967204</created>
+      <option name="number" value="00031" />
+      <option name="presentableId" value="LOCAL-00031" />
+      <option name="project" value="LOCAL" />
+      <updated>1737059967204</updated>
+    </task>
+    <task id="LOCAL-00032" summary="possible fix for having artifacts.&#10;&#10;Co-authored-by: lara &lt;struck08@ads.uni-passau.de&gt;">
+      <option name="closed" value="true" />
+      <created>1737060064574</created>
+      <option name="number" value="00032" />
+      <option name="presentableId" value="LOCAL-00032" />
+      <option name="project" value="LOCAL" />
+      <updated>1737060064574</updated>
+    </task>
+    <task id="LOCAL-00033" summary="possible fix for having artifacts.&#10;&#10;Co-authored-by: lara &lt;struck08@ads.uni-passau.de&gt;">
+      <option name="closed" value="true" />
+      <created>1737060291637</created>
+      <option name="number" value="00033" />
+      <option name="presentableId" value="LOCAL-00033" />
+      <option name="project" value="LOCAL" />
+      <updated>1737060291637</updated>
+    </task>
+    <task id="LOCAL-00034" summary="possible fix for having artifacts.&#10;&#10;Co-authored-by: lara &lt;struck08@ads.uni-passau.de&gt;">
+      <option name="closed" value="true" />
+      <created>1737061083407</created>
+      <option name="number" value="00034" />
+      <option name="presentableId" value="LOCAL-00034" />
+      <option name="project" value="LOCAL" />
+      <updated>1737061083407</updated>
+    </task>
+    <task id="LOCAL-00035" summary="possible fix for having artifacts.&#10;&#10;Co-authored-by: lara &lt;struck08@ads.uni-passau.de&gt;">
+      <option name="closed" value="true" />
+      <created>1737061392984</created>
+      <option name="number" value="00035" />
+      <option name="presentableId" value="LOCAL-00035" />
+      <option name="project" value="LOCAL" />
+      <updated>1737061392984</updated>
+    </task>
+    <task id="LOCAL-00036" summary="possible fix for having artifacts.&#10;&#10;Co-authored-by: lara &lt;struck08@ads.uni-passau.de&gt;">
+      <option name="closed" value="true" />
+      <created>1737061722053</created>
+      <option name="number" value="00036" />
+      <option name="presentableId" value="LOCAL-00036" />
+      <option name="project" value="LOCAL" />
+      <updated>1737061722053</updated>
+    </task>
+    <task id="LOCAL-00037" summary="possible fix for having artifacts.&#10;&#10;Co-authored-by: lara &lt;struck08@ads.uni-passau.de&gt;">
+      <option name="closed" value="true" />
+      <created>1737061901137</created>
+      <option name="number" value="00037" />
+      <option name="presentableId" value="LOCAL-00037" />
+      <option name="project" value="LOCAL" />
+      <updated>1737061901137</updated>
+    </task>
+    <task id="LOCAL-00038" summary="possible fix for having artifacts.&#10;&#10;Co-authored-by: lara &lt;struck08@ads.uni-passau.de&gt;">
+      <option name="closed" value="true" />
+      <created>1737062955082</created>
+      <option name="number" value="00038" />
+      <option name="presentableId" value="LOCAL-00038" />
+      <option name="project" value="LOCAL" />
+      <updated>1737062955082</updated>
+    </task>
+    <task id="LOCAL-00039" summary="possible fix for having artifacts.&#10;&#10;Co-authored-by: lara &lt;struck08@ads.uni-passau.de&gt;">
+      <option name="closed" value="true" />
+      <created>1737063363238</created>
+      <option name="number" value="00039" />
+      <option name="presentableId" value="LOCAL-00039" />
+      <option name="project" value="LOCAL" />
+      <updated>1737063363238</updated>
+    </task>
+    <task id="LOCAL-00040" summary="possible fix for having artifacts.&#10;&#10;Co-authored-by: lara &lt;struck08@ads.uni-passau.de&gt;">
+      <option name="closed" value="true" />
+      <created>1737063864534</created>
+      <option name="number" value="00040" />
+      <option name="presentableId" value="LOCAL-00040" />
+      <option name="project" value="LOCAL" />
+      <updated>1737063864535</updated>
+    </task>
+    <task id="LOCAL-00041" summary="possible fix for having artifacts.&#10;&#10;Co-authored-by: lara &lt;struck08@ads.uni-passau.de&gt;">
+      <option name="closed" value="true" />
+      <created>1737064451257</created>
+      <option name="number" value="00041" />
+      <option name="presentableId" value="LOCAL-00041" />
+      <option name="project" value="LOCAL" />
+      <updated>1737064451257</updated>
+    </task>
+    <task id="LOCAL-00042" summary="possible fix for having artifacts.&#10;&#10;Co-authored-by: lara &lt;struck08@ads.uni-passau.de&gt;">
+      <option name="closed" value="true" />
+      <created>1737065238196</created>
+      <option name="number" value="00042" />
+      <option name="presentableId" value="LOCAL-00042" />
+      <option name="project" value="LOCAL" />
+      <updated>1737065238196</updated>
+    </task>
+    <task id="LOCAL-00043" summary="possible fix for having artifacts.&#10;&#10;Co-authored-by: lara &lt;struck08@ads.uni-passau.de&gt;">
+      <option name="closed" value="true" />
+      <created>1737065856062</created>
+      <option name="number" value="00043" />
+      <option name="presentableId" value="LOCAL-00043" />
+      <option name="project" value="LOCAL" />
+      <updated>1737065856062</updated>
+    </task>
+    <task id="LOCAL-00044" summary="possible fix for having artifacts.&#10;&#10;Co-authored-by: lara &lt;struck08@ads.uni-passau.de&gt;">
+      <option name="closed" value="true" />
+      <created>1737066289319</created>
+      <option name="number" value="00044" />
+      <option name="presentableId" value="LOCAL-00044" />
+      <option name="project" value="LOCAL" />
+      <updated>1737066289319</updated>
+    </task>
+    <task id="LOCAL-00045" summary="possible fix for having artifacts.&#10;&#10;Co-authored-by: lara &lt;struck08@ads.uni-passau.de&gt;">
+      <option name="closed" value="true" />
+      <created>1737066758234</created>
+      <option name="number" value="00045" />
+      <option name="presentableId" value="LOCAL-00045" />
+      <option name="project" value="LOCAL" />
+      <updated>1737066758234</updated>
+    </task>
+    <task id="LOCAL-00046" summary="possible fix for having artifacts.&#10;&#10;Co-authored-by: lara &lt;struck08@ads.uni-passau.de&gt;">
+      <option name="closed" value="true" />
+      <created>1737066952229</created>
+      <option name="number" value="00046" />
+      <option name="presentableId" value="LOCAL-00046" />
+      <option name="project" value="LOCAL" />
+      <updated>1737066952229</updated>
+    </task>
+    <task id="LOCAL-00047" summary="possible fix for having artifacts.&#10;&#10;Co-authored-by: lara &lt;struck08@ads.uni-passau.de&gt;">
+      <option name="closed" value="true" />
+      <created>1737067035793</created>
+      <option name="number" value="00047" />
+      <option name="presentableId" value="LOCAL-00047" />
+      <option name="project" value="LOCAL" />
+      <updated>1737067035793</updated>
+    </task>
+    <task id="LOCAL-00048" summary="possible fix for having artifacts.&#10;&#10;Co-authored-by: lara &lt;struck08@ads.uni-passau.de&gt;">
+      <option name="closed" value="true" />
+      <created>1737067245060</created>
+      <option name="number" value="00048" />
+      <option name="presentableId" value="LOCAL-00048" />
+      <option name="project" value="LOCAL" />
+      <updated>1737067245060</updated>
+    </task>
+    <task id="LOCAL-00049" summary="possible fix for having artifacts.&#10;&#10;Co-authored-by: lara &lt;struck08@ads.uni-passau.de&gt;">
+      <option name="closed" value="true" />
+      <created>1737068328626</created>
+      <option name="number" value="00049" />
+      <option name="presentableId" value="LOCAL-00049" />
+      <option name="project" value="LOCAL" />
+      <updated>1737068328626</updated>
+    </task>
+    <task id="LOCAL-00050" summary="possible fix for having artifacts.&#10;&#10;Co-authored-by: lara &lt;struck08@ads.uni-passau.de&gt;">
+      <option name="closed" value="true" />
+      <created>1737069137871</created>
+      <option name="number" value="00050" />
+      <option name="presentableId" value="LOCAL-00050" />
+      <option name="project" value="LOCAL" />
+      <updated>1737069137873</updated>
+    </task>
+    <task id="LOCAL-00051" summary="debugging server-side docker compose">
+      <option name="closed" value="true" />
+      <created>1737205262382</created>
+      <option name="number" value="00051" />
+      <option name="presentableId" value="LOCAL-00051" />
+      <option name="project" value="LOCAL" />
+      <updated>1737205262382</updated>
+    </task>
+    <task id="LOCAL-00052" summary="debugging device-side docker compose">
+      <option name="closed" value="true" />
+      <created>1737210358237</created>
+      <option name="number" value="00052" />
+      <option name="presentableId" value="LOCAL-00052" />
+      <option name="project" value="LOCAL" />
+      <updated>1737210358237</updated>
+    </task>
+    <task id="LOCAL-00053" summary="Login as Admin works now.">
+      <option name="closed" value="true" />
+      <created>1737214161653</created>
+      <option name="number" value="00053" />
+      <option name="presentableId" value="LOCAL-00053" />
+      <option name="project" value="LOCAL" />
+      <updated>1737214161653</updated>
+    </task>
+    <task id="LOCAL-00054" summary="Added the /update-status endpoint, which was mentioned in the SimulatedDeviceService">
+      <option name="closed" value="true" />
+      <created>1737217896460</created>
+      <option name="number" value="00054" />
+      <option name="presentableId" value="LOCAL-00054" />
+      <option name="project" value="LOCAL" />
+      <updated>1737217896461</updated>
+    </task>
+    <task id="LOCAL-00055" summary="code cleaning">
+      <option name="closed" value="true" />
+      <created>1737219677303</created>
+      <option name="number" value="00055" />
+      <option name="presentableId" value="LOCAL-00055" />
+      <option name="project" value="LOCAL" />
+      <updated>1737219677303</updated>
+    </task>
+    <task id="LOCAL-00056" summary="here we go again with the build-job. First try...">
+      <option name="closed" value="true" />
+      <created>1737219904257</created>
+      <option name="number" value="00056" />
+      <option name="presentableId" value="LOCAL-00056" />
+      <option name="project" value="LOCAL" />
+      <updated>1737219904257</updated>
+    </task>
+    <task id="LOCAL-00057" summary="here we go again with the build-job. deleted the target folder.">
+      <option name="closed" value="true" />
+      <created>1737220208305</created>
+      <option name="number" value="00057" />
+      <option name="presentableId" value="LOCAL-00057" />
+      <option name="project" value="LOCAL" />
+      <updated>1737220208305</updated>
+    </task>
+    <task id="LOCAL-00058" summary="here we go again with the build-job. adjusted the script">
+      <option name="closed" value="true" />
+      <created>1737220374663</created>
+      <option name="number" value="00058" />
+      <option name="presentableId" value="LOCAL-00058" />
+      <option name="project" value="LOCAL" />
+      <updated>1737220374663</updated>
+    </task>
+    <task id="LOCAL-00059" summary="moved the test files to the server package.">
+      <option name="closed" value="true" />
+      <created>1737276756803</created>
+      <option name="number" value="00059" />
+      <option name="presentableId" value="LOCAL-00059" />
+      <option name="project" value="LOCAL" />
+      <updated>1737276756803</updated>
+    </task>
+    <task id="LOCAL-00060" summary="Trying to add the tests that we had before we restructured. AgentControllerTest passes all the tests.">
+      <option name="closed" value="true" />
+      <created>1737287842762</created>
+      <option name="number" value="00060" />
+      <option name="presentableId" value="LOCAL-00060" />
+      <option name="project" value="LOCAL" />
+      <updated>1737287842762</updated>
+    </task>
+    <task id="LOCAL-00061" summary="AgentServiceTest and AgentTest pass.">
+      <option name="closed" value="true" />
+      <created>1737293593513</created>
+      <option name="number" value="00061" />
+      <option name="presentableId" value="LOCAL-00061" />
+      <option name="project" value="LOCAL" />
+      <updated>1737293593513</updated>
+    </task>
+    <task id="LOCAL-00062" summary="Fixed network starting in docker-compose for Device">
+      <option name="closed" value="true" />
+      <created>1737379980506</created>
+      <option name="number" value="00062" />
+      <option name="presentableId" value="LOCAL-00062" />
+      <option name="project" value="LOCAL" />
+      <updated>1737379980507</updated>
+    </task>
+    <task id="LOCAL-00063" summary="Fixed to check for firmware and changed datatype to string from deviceID&#10;Co-authored-by: Jasmin1707 &lt;sadegh02@ads.uni-passau.de&gt;">
+      <option name="closed" value="true" />
+      <created>1737392238066</created>
+      <option name="number" value="00063" />
+      <option name="presentableId" value="LOCAL-00063" />
+      <option name="project" value="LOCAL" />
+      <updated>1737392238066</updated>
+    </task>
+    <task id="LOCAL-00064" summary="SimulatedDeviceServiceTest runs and passes.&#10;&#10;Co-authored-by: lara &lt;struck08@ads.uni-passau.de&gt;">
+      <option name="closed" value="true" />
+      <created>1737563770443</created>
+      <option name="number" value="00064" />
+      <option name="presentableId" value="LOCAL-00064" />
+      <option name="project" value="LOCAL" />
+      <updated>1737563770443</updated>
+    </task>
+    <task id="LOCAL-00065" summary="SimulatedDeviceTest runs and passes.&#10;&#10;Co-authored-by: lara &lt;struck08@ads.uni-passau.de&gt;">
+      <option name="closed" value="true" />
+      <created>1737564256123</created>
+      <option name="number" value="00065" />
+      <option name="presentableId" value="LOCAL-00065" />
+      <option name="project" value="LOCAL" />
+      <updated>1737564256123</updated>
+    </task>
+    <task id="LOCAL-00066" summary="fixed update in dashboard bug">
+      <option name="closed" value="true" />
+      <created>1737686175615</created>
+      <option name="number" value="00066" />
+      <option name="presentableId" value="LOCAL-00066" />
+      <option name="project" value="LOCAL" />
+      <updated>1737686175615</updated>
+    </task>
+    <task id="LOCAL-00067" summary="Reached 100% code coverage for simulatedDeviceService.">
+      <option name="closed" value="true" />
+      <created>1737927647970</created>
+      <option name="number" value="00067" />
+      <option name="presentableId" value="LOCAL-00067" />
+      <option name="project" value="LOCAL" />
+      <updated>1737927647970</updated>
+    </task>
+    <task id="LOCAL-00068" summary="Reached 100% code coverage for firmware package.">
+      <option name="closed" value="true" />
+      <created>1737929011629</created>
+      <option name="number" value="00068" />
+      <option name="presentableId" value="LOCAL-00068" />
+      <option name="project" value="LOCAL" />
+      <updated>1737929011629</updated>
+    </task>
+    <task id="LOCAL-00069" summary="User package has reached 97% of code coverage.">
+      <option name="closed" value="true" />
+      <created>1737974901619</created>
+      <option name="number" value="00069" />
+      <option name="presentableId" value="LOCAL-00069" />
+      <option name="project" value="LOCAL" />
+      <updated>1737974901619</updated>
+    </task>
+    <task id="LOCAL-00070" summary="AgentControllerTest has now 100% code coverage.">
+      <option name="closed" value="true" />
+      <created>1737981912451</created>
+      <option name="number" value="00070" />
+      <option name="presentableId" value="LOCAL-00070" />
+      <option name="project" value="LOCAL" />
+      <updated>1737981912452</updated>
+    </task>
+    <task id="LOCAL-00071" summary="changed voverage in yml">
+      <option name="closed" value="true" />
+      <created>1737993180201</created>
+      <option name="number" value="00071" />
+      <option name="presentableId" value="LOCAL-00071" />
+      <option name="project" value="LOCAL" />
+      <updated>1737993180201</updated>
+    </task>
+    <task id="LOCAL-00072" summary="changed coverage in yml">
+      <option name="closed" value="true" />
+      <created>1737993715590</created>
+      <option name="number" value="00072" />
+      <option name="presentableId" value="LOCAL-00072" />
+      <option name="project" value="LOCAL" />
+      <updated>1737993715591</updated>
+    </task>
+    <task id="LOCAL-00073" summary="basic functionality for leds.">
+      <option name="closed" value="true" />
+      <created>1738056216200</created>
+      <option name="number" value="00073" />
+      <option name="presentableId" value="LOCAL-00073" />
+      <option name="project" value="LOCAL" />
+      <updated>1738056216200</updated>
+    </task>
+    <task id="LOCAL-00074" summary="Leds work on the Device.">
+      <option name="closed" value="true" />
+      <created>1738246432271</created>
+      <option name="number" value="00074" />
+      <option name="presentableId" value="LOCAL-00074" />
+      <option name="project" value="LOCAL" />
+      <updated>1738246432271</updated>
+    </task>
+    <task id="LOCAL-00075" summary="Adjusted author tags.">
+      <option name="closed" value="true" />
+      <created>1738306718064</created>
+      <option name="number" value="00075" />
+      <option name="presentableId" value="LOCAL-00075" />
+      <option name="project" value="LOCAL" />
+      <updated>1738306718065</updated>
+    </task>
+    <option name="localTasksCounter" value="76" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="OPEN_GENERIC_TABS">
+      <map>
+        <entry key="b5e62176-d245-4c49-b7a5-db3fcda90469" value="TOOL_WINDOW" />
+      </map>
+    </option>
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="origin/fix-softwareupdate-dashboard" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+        <entry key="b5e62176-d245-4c49-b7a5-db3fcda90469">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="debugging device-side docker compose" />
+    <MESSAGE value="Login as Admin works now." />
+    <MESSAGE value="Added the /update-status endpoint, which was mentioned in the SimulatedDeviceService" />
+    <MESSAGE value="code cleaning" />
+    <MESSAGE value="here we go again with the build-job. First try..." />
+    <MESSAGE value="here we go again with the build-job. deleted the target folder." />
+    <MESSAGE value="here we go again with the build-job. adjusted the script" />
+    <MESSAGE value="moved the test files to the server package." />
+    <MESSAGE value="Trying to add the tests that we had before we restructured. AgentControllerTest passes all the tests." />
+    <MESSAGE value="AgentServiceTest and AgentTest pass." />
+    <MESSAGE value="Fixed network starting in docker-compose for Device" />
+    <MESSAGE value="Fixed to check for firmware and changed datatype to string from deviceID" />
+    <MESSAGE value="Fixed to check for firmware and changed datatype to string from deviceID&#10;Co-authored-by: Jasmin1707 &lt;sadegh02@ads.uni-passau.de&gt;" />
+    <MESSAGE value="SimulatedDeviceServiceTest runs and passes.&#10;&#10;Co-authored-by: lara &lt;struck08@ads.uni-passau.de&gt;" />
+    <MESSAGE value="SimulatedDeviceTest runs and passes.&#10;&#10;Co-authored-by: lara &lt;struck08@ads.uni-passau.de&gt;" />
+    <MESSAGE value="fixed update in dashboard bug" />
+    <MESSAGE value="Reached 100% code coverage for simulatedDeviceService." />
+    <MESSAGE value="Reached 100% code coverage for firmware package." />
+    <MESSAGE value="User package has reached 97% of code coverage." />
+    <MESSAGE value="AgentControllerTest has now 100% code coverage." />
+    <MESSAGE value="changed voverage in yml" />
+    <MESSAGE value="changed coverage in yml" />
+    <MESSAGE value="basic functionality for leds." />
+    <MESSAGE value="Leds work on the Device." />
+    <MESSAGE value="Adjusted author tags." />
+    <option name="LAST_COMMIT_MESSAGE" value="Adjusted author tags." />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/../IoT_Device/src/Main.java</url>
+          <line>11</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/Device/src/Main.java</url>
+          <line>11</line>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/Device/Communicator/src/Main.java</url>
+          <line>11</line>
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/Device/Updater/src/Main.java</url>
+          <line>11</line>
+          <option name="timeStamp" value="5" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/core$All_in_Communicator.ic" NAME="All in Communicator Coverage Results" MODIFIED="1738168427736" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true" />
+    <SUITE FILE_PATH="coverage/core$java_in_core__1___org_example_.ic" NAME="java in core (1) (org.example) Coverage Results" MODIFIED="1737927675479" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true" />
+    <SUITE FILE_PATH="coverage/core$test_in_core__1___org_example_.ic" NAME="test in core (1) (org.example) Coverage Results" MODIFIED="1737986590885" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true" />
+    <SUITE FILE_PATH="coverage/core$IoTFleetManagment_test_in_core__1___org_example_.ic" NAME="IoTFleetManagment.test in core (1) (org.example) Coverage Results" MODIFIED="1738138003095" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>IoTFleetManagment.test.*</FILTER>
+    </SUITE>
+    <SUITE FILE_PATH="coverage/core$All_in_core__1___org_example_.ic" NAME="All in core (1) (org.example) Coverage Results" MODIFIED="1738138061826" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true" />
+    <SUITE FILE_PATH="coverage/core$java_in_Communicator.ic" NAME="java in Communicator Coverage Results" MODIFIED="1737927550113" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true" />
+  </component>
+</project>
