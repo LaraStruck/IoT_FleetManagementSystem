@@ -23,6 +23,7 @@ build_job:
   only:
     - main
     - develop
+    - release
 
 test_job:
   stage: test
